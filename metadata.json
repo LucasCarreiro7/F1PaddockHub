@@ -1,0 +1,8 @@
+{
+  "name": "F1 Paddock Hub",
+  "description": "A real-time Formula 1 dashboard with live timing, championship standings, and race schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
