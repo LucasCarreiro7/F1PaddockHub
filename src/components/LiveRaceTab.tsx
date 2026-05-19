@@ -187,6 +187,9 @@ export default function LiveRaceTab() {
                     <span className="text-sm font-black italic uppercase text-white">
                       {fastestLapDriver.Driver.givenName.substring(0,1)}. {fastestLapDriver.Driver.familyName}
                     </span>
+                    <span className="text-[10px] text-white/70 font-bold uppercase tracking-tight italic">
+                      {fastestLapDriver.Constructor.name}
+                    </span>
                     <div className="text-[11px] text-green-500 font-bold uppercase tracking-tight flex items-center gap-2 bg-green-500/10 px-2 py-0.5 rounded-sm">
                       {fastestLapDriver.FastestLap.Time.time}
                       <Timer size={10} />
